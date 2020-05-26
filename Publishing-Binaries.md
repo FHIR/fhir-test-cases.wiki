@@ -14,7 +14,7 @@ All successful merges and pushes to [master](https://github.com/FHIR/fhir-test-c
 ```
 
 ### Publishing Release Builds:
-All successful merges to the [release](https://github.com/FHIR/fhir-test-cases/tree/release) branch result in a release builds being published to [OSSRH](https://oss.sonatype.org/). The release version is derived from the current `version` in the base directory `pom.xml` file. This value will then be incremented by the deployment pipeline. For example, if the a release is published with the following `pom.xml`:
+All successful merges to the [release](https://github.com/FHIR/fhir-test-cases/tree/release) branch result in a release build being published to [OSSRH](https://oss.sonatype.org/). The release version is derived from the current `version` in the base directory `pom.xml` file. This value will then be incremented by the deployment pipeline. For example, if the a release is published with the following `pom.xml`:
 
 ```xml
     <groupId>org.hl7.fhir.testcases</groupId>
@@ -23,6 +23,6 @@ All successful merges to the [release](https://github.com/FHIR/fhir-test-cases/t
     <packaging>jar</packaging>
 ```
 
-The deployment pipeline will release version `1.1.15` to maven, as a non-SNAPSHOT release, and then increment the version number to `1.1.16-SNAPSHOT`.
+The deployment pipeline will release version `1.1.15` to maven, as a non-SNAPSHOT release, then increment the version number to `1.1.16-SNAPSHOT` and commit the new pom.xml changes to master.
 
-This release will be tagged and committed to GitHub, and the release notes are pulled from the [RELEASE_NOTES](https://github.com/FHIR/fhir-test-cases/blob/master/RELEASE_NOTES.md) file in the base directory of the project. This file is then cleared and committed after each release.
+This release is tagged and pushed to GitHub, and the release notes are pulled from the [RELEASE_NOTES](https://github.com/FHIR/fhir-test-cases/blob/master/RELEASE_NOTES.md) file in the base directory of the project. This file is then cleared and committed after each release.
