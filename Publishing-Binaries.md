@@ -3,7 +3,7 @@ The [fhir-test-cases](https://github.com/FHIR/fhir-test-cases) library relies on
 ### Publishing Locally:
 As with most maven projects, running `mvn install` from the root directory will install the built SNAPSHOT version in your local `~/.m2/repository` directory. This will allow you to test your changes locally before pushing to the remote repo.
 
-### Publishing SNAPSHOT Builds:
+### Publishing SNAPSHOT Builds to [OSSRH](https://oss.sonatype.org/):
 All successful merges and pushes to [master](https://github.com/FHIR/fhir-test-cases) branch result in a SNAPSHOT build being published to [OSSRH](https://oss.sonatype.org/). SNAPSHOT version is determined by the artifact `version` specified in the base directory `pom.xml` file.
 
 ```xml
