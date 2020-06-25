@@ -9,19 +9,19 @@ It is important to ensure this file is up to date, as the release notes are gene
 #### 2. Create a Pull Request Between master and release branches.
 Select the 'Pull requests' tab at the top of the project, then create a pull request merging master into the release branch.
 
-For the pull request title, put down the version of the release. For example, for the release of version `5.0.10`, I would put `v5.0.10` as the title of the pull request.
+For the pull request title, put down the version of the release. For example, for the release of version `5.0.10`, you would put `v5.0.10` as the title of the pull request.
 
 [[https://github.com/FHIR/fhir-test-cases/blob/master/documentation/images/OpeningAPullRequest.png]]
 
 Proper naming of the merges assists with debugging (if needed), and allows for a clean git log on the release branch.
 
-As part of the branch checks, you will be required to add at least one reviewer to this request. These reviewers need to approve before the merge to release can take place. If you are unsure of who can do this review, add [grahamegrieve](https://github.com/grahamegrieve), [jamesagnew](https://github.com/jamesagnew), or [markiantorno](https://github.com/markiantorno) as reviewers.
+As part of the branch checks, you will be required to add at least one reviewer to this request. These reviewers need to approve before the merge to release can take place. If you are unsure of who can do this review, add [grahamegrieve](https://github.com/grahamegrieve), [jamesagnew](https://github.com/jamesagnew), and [markiantorno](https://github.com/markiantorno) as reviewers.
 
 Listed in the pull request, there will also be pending checks being run on Azure Pipelines. The pull request pipeline will run a full maven build for all three mainstream operating systems (Windows, OSX, and Ubuntu). These checks are also required to complete successfully before merging is allowed. 
 
 [[https://github.com/FHIR/fhir-test-cases/blob/master/documentation/images/DisplayingChecks.png]]
 
-If any of these checks fail, refer to the guide on how to view logs and debug builds in Azure!!!!!
+If any of these checks fail, refer to [wiki on debugging pipeline failures](https://github.com/FHIR/fhir-test-cases/wiki/Debugging-Pipeline-Build-Failures)
 
 #### 3. Squash and merge the request.
 Ensure that you select "Squash and merge" from the drop down menu or merge options. Please do not select "Create a merge commit", or "Rebase and merge". What we want on the release branch is a list of commits, corresponding to each released version. This way, if there is an issue with a given release, reverting is more straightforward.
