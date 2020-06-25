@@ -21,7 +21,7 @@ Listed in the pull request, there will also be pending checks being run on Azure
 
 [[https://github.com/FHIR/fhir-test-cases/blob/master/documentation/images/DisplayingChecks.png]]
 
-If any of these checks fail, refer to [wiki on debugging pipeline failures](https://github.com/FHIR/fhir-test-cases/wiki/Debugging-Pipeline-Build-Failures)
+If any of these checks fail, you can click on the "Details" option to the right of each check. For more detailed assistance with investigating pipeline failures, please refer to the [wiki page](https://github.com/FHIR/fhir-test-cases/wiki/Debugging-Pipeline-Build-Failures)
 
 #### 3. Squash and merge the request.
 Ensure that you select "Squash and merge" from the drop down menu or merge options. Please do not select "Create a merge commit", or "Rebase and merge". What we want on the release branch is a list of commits, corresponding to each released version. This way, if there is an issue with a given release, reverting is more straightforward.
