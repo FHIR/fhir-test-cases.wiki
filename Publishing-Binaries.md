@@ -16,7 +16,7 @@ All successful merges and pushes to `master` branch result in a SNAPSHOT build b
 ```
 
 ### Publishing Release Builds:
-All successful merges to the `release` branch result in a release build being published to [OSSRH](https://oss.sonatype.org/). The release version is derived from the current `version` in the base directory `pom.xml` file. This value will then be incremented by the deployment pipeline. For example, if the a release is published with the following `pom.xml`:
+Releases are triggered through Azure pipelines from the master branch. All release pipeline runs result in a release build being published to [OSSRH](https://oss.sonatype.org/). The release version is derived from the current `version` in the base directory `pom.xml` file. This value will then be incremented by the deployment pipeline. For example, if the a release is published with the following `pom.xml`:
 
 ```xml
     <groupId>org.hl7.fhir.testcases</groupId>
