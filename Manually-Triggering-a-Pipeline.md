@@ -21,6 +21,6 @@ Select the three vertical dots on the right of the pipeline entry. From that dro
 [[https://github.com/FHIR/fhir-test-cases/blob/master/documentation/images/PipelineMenu.png]]
 
 #### 4. Select Branch and Run
-Ensure that the correct Branch/tag is selected for the pipeline you wish to run. (_release branch for Release Pipeline, master branch for Master Pipeline_), and press "Run".
+Ensure that the correct Branch/tag is selected for the pipeline you wish to run. (_for our case, it will always be master_), and press "Run".
 
 [[https://github.com/FHIR/fhir-test-cases/blob/master/documentation/images/SelectBranchAndRun.png]]
